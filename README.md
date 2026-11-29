@@ -1,8 +1,8 @@
-# Hi, I'm Amanda Gangamini 👋
+# Hi, I'm Amanda Gangamini 
 
-🎓 **IT Undergraduate | Artificial Intelligence Specialization**
-🏫 **SLIIT | Faculty of Computing**
-💻 **Machine Learning | Data Science | Full-Stack Development**
+ **IT Undergraduate | Artificial Intelligence Specialization**
+ **SLIIT | Faculty of Computing**
+ **Machine Learning | Data Science | Full-Stack Development**
 
 ---
 
